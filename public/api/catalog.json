@@ -2,23 +2,23 @@
   "schema_version": "1.1",
   "project": "HubHum — A Git Hub for Humans",
   "site_url": "https://davanzokeoma.github.io/HubHum/",
-  "generated_at": "2026-11-26T12:29:38.302595+00:00",
-  "total_apps": 2625,
+  "generated_at": "2026-11-29T21:25:39.356016+00:00",
+  "total_apps": 2626,
   "tier_counts": {
     "tier3_powertool": 319,
     "tier2_webapp": 797,
-    "tier1_gui": 1509
+    "tier1_gui": 1510
   },
   "app_type_counts": {
     "resource": 11,
     "cli": 308,
     "selfhosted": 796,
-    "desktop": 1509,
+    "desktop": 1510,
     "webapp": 1
   },
   "categories": {
     "Graphics & Design": 70,
-    "Productivity": 1316,
+    "Productivity": 1317,
     "Security & Privacy": 59,
     "Utilities & Power Tools": 306,
     "Video & Audio": 122,
@@ -33033,7 +33033,7 @@
         "fr": "vCards ajoute des photos et des numéros locaux à vos contacts, améliorant l’affichage des appels et messages sur iOS et Android.",
         "de": "vCards fügt Ihren Kontakten lokale Fotos und Nummern hinzu und verbessert die Anzeige von Anrufen und Nachrichten auf iOS und Android."
       },
-      "download_url": "https://github.com/metowolf/vCards/releases/download/2026.10.28-003420/default.vcf",
+      "download_url": "https://github.com/metowolf/vCards/releases/download/2026.11.29-042933/default.vcf",
       "updated_at": "2026-11-23"
     },
     {
@@ -34125,7 +34125,7 @@
         "fr": "Gérez vos progrès de divertissement, découvrez de nouveaux médias et connectez-vous avec d'autres passionnés via une interface mobile épurée.",
         "de": "Verwalten Sie Ihren Medienfortschritt, entdecken Sie neue Inhalte und vernetzen Sie sich mit anderen Fans über eine saubere mobile Oberfläche."
       },
-      "download_url": "https://github.com/czy0729/Bangumi/releases/download/8.42.2/bangumi_v8.42.2_arm64-v8a.apk",
+      "download_url": "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.3_arm64-v8a.apk",
       "updated_at": "2026-11-25"
     },
     {
@@ -51594,7 +51594,7 @@
         "fr": "Générez des diapositives hors ligne à partir de descriptions simples via une application privée.",
         "de": "Generieren Sie Folien offline aus einfachen Textbeschreibungen mit einer privaten Desktop-App."
       },
-      "download_url": "https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-win.exe",
+      "download_url": "https://github.com/arcsin1/oh-my-ppt/releases/download/v3.0.0/oh-my-ppt-3.0.0-win.exe",
       "updated_at": "2026-11-21"
     },
     {
@@ -69178,7 +69178,7 @@
         "fr": "Profitez de votre bibliothèque musicale hors ligne avec une interface élégante, des paroles synchronisées et des thèmes personnalisables.",
         "de": "Genießen Sie Ihre Musikbibliothek offline mit einer eleganten Benutzeroberfläche, synchronisierten Liedtexten und Themes."
       },
-      "download_url": "https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_windows.exe",
+      "download_url": "https://github.com/dupitydumb/Audion/releases/download/v1.5.0/audion_1.5.0_windows.exe",
       "updated_at": "2026-11-21"
     },
     {
@@ -73464,6 +73464,34 @@
       },
       "download_url": "https://vectors.nlpl.eu/explore/embeddings/",
       "updated_at": "2026-11-25"
+    },
+    {
+      "slug": "iliad-unofficial-api",
+      "name": "Iliad Unofficial API",
+      "tagline": "Community-made helper tool for account info",
+      "repo_url": "https://github.com/mattvoid/iliad-unofficial-api",
+      "full_name": "mattvoid/iliad-unofficial-api",
+      "category": "Productivity",
+      "tags": [
+        "utility",
+        "developer-tools"
+      ],
+      "icon": "/icons/iliad-unofficial-api.png",
+      "is_webapp": false,
+      "app_type": "desktop",
+      "operatingSystem": "Windows, macOS, Linux",
+      "license": "Open Source (GPL v2)",
+      "stars": 7,
+      "tier": "tier1_gui",
+      "summary": "An independent community project that lets developers interact with mobile account details through custom code requests.",
+      "i18n": {
+        "it": "Un progetto indipendente che consente di interagire con i dettagli dell'account mobile tramite richieste di codice personalizzate.",
+        "es": "Un proyecto independiente que permite interactuar con los detalles de la cuenta móvil mediante solicitudes de código personalizadas.",
+        "fr": "Un projet indépendant permettant d'interagir avec les détails du compte mobile via des requêtes de code personnalisées.",
+        "de": "Ein unabhängiges Projekt zur Interaktion mit Mobilkonto-Details über benutzerdefinierte Code-Anfragen."
+      },
+      "download_url": "https://github.com/MattVoid/Iliad-Unofficial-API/releases",
+      "updated_at": "2026-11-29"
     },
     {
       "slug": "hubhum",
