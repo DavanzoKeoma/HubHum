@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/oh-my-ppt.png"
 stars: 2680
 source_url: "https://github.com/arcsin1/oh-my-ppt"
-download_url: "https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-win.exe"
-downloadUrl: "https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-win.exe"
+download_url: "https://github.com/arcsin1/oh-my-ppt/releases/download/v3.0.0/oh-my-ppt-3.0.0-win.exe"
+downloadUrl: "https://github.com/arcsin1/oh-my-ppt/releases/download/v3.0.0/oh-my-ppt-3.0.0-win.exe"
 download_label: "Download for Windows (.exe)"
 license: "Open Source (Apache 2.0)"
 scouting_tier: "tier1_gui"
@@ -57,7 +57,7 @@ Oh My PPT is a private desktop application that turns your text prompts or docum
 * **Built-in style library:** Choose from dozens of unique professional design themes or bring your own custom style packages.
 
 ### How to install (Download)
-* [Download for Windows (.exe)](https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-win.exe)
+* [Download for Windows (.exe)](https://github.com/arcsin1/oh-my-ppt/releases/download/v3.0.0/oh-my-ppt-3.0.0-win.exe)
 * [Download for Mac (.dmg - Apple Silicon)](https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-mac_arm64.dmg)
 * [Download for Mac (.dmg - Intel)](https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-mac_x64.dmg)
 * [Download for Linux (.AppImage - x64)](https://github.com/arcsin1/oh-my-ppt/releases/download/v2.11.0/oh-my-ppt-2.11.0-linux_amd64.AppImage)

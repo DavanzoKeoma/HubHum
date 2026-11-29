@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/bangumi.png"
 stars: 6276
 source_url: "https://github.com/czy0729/Bangumi"
-download_url: "https://github.com/czy0729/Bangumi/releases/download/8.42.2/bangumi_v8.42.2_arm64-v8a.apk"
-downloadUrl: "https://github.com/czy0729/Bangumi/releases/download/8.42.2/bangumi_v8.42.2_arm64-v8a.apk"
+download_url: "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.3_arm64-v8a.apk"
+downloadUrl: "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.3_arm64-v8a.apk"
 download_label: "Download for Android (.apk)"
 license: "Open Source (MIT)"
 scouting_tier: "tier1_gui"
@@ -58,7 +58,7 @@ Bangumi is an independent mobile companion designed to help you organize and tra
 
 ### How to install (Download)
 You can download the latest application setup file directly for your device:
-* [Download for Android (.apk)](https://github.com/czy0729/Bangumi/releases/download/8.42.2/bangumi_v8.42.2_arm64-v8a.apk)
+* [Download for Android (.apk)](https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.3_arm64-v8a.apk)
 * For alternative installation guides and sideloading options, visit the [Official Releases Page](https://github.com/czy0729/Bangumi/releases).
 
 ### Pros and Cons

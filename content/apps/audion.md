@@ -10,8 +10,8 @@ category: "Video & Audio"
 icon: "/icons/audion.png"
 stars: 528
 source_url: "https://github.com/dupitydumb/Audion"
-download_url: "https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_windows.exe"
-downloadUrl: "https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_windows.exe"
+download_url: "https://github.com/dupitydumb/Audion/releases/download/v1.5.0/audion_1.5.0_windows.exe"
+downloadUrl: "https://github.com/dupitydumb/Audion/releases/download/v1.5.0/audion_1.5.0_windows.exe"
 download_label: "Download for Windows (.exe)"
 license: "Open Source (GPL v3)"
 scouting_tier: "tier1_gui"
@@ -58,7 +58,7 @@ Audion is a privacy-friendly music player that organizes and plays your personal
 
 ### How to install (Download)
 Get the latest version directly for your preferred platform:
-* [Download for Windows (.exe)](https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_windows.exe)
+* [Download for Windows (.exe)](https://github.com/dupitydumb/Audion/releases/download/v1.5.0/audion_1.5.0_windows.exe)
 * [Download for Windows (.msi)](https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_windows.msi)
 * [Download for Mac (.dmg)](https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_macos.dmg)
 * [Download for Android (.apk)](https://github.com/dupitydumb/Audion/releases/download/v1.4.3/audion_1.4.3_android.apk)
