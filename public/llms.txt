@@ -2,7 +2,7 @@
 
 > Plain-English, verified directory of free and open-source software explained without developer jargon, pointing strictly to official GitHub releases and upstream creator channels.
 
-Catalog Size: 2626 open-source tools (Tier 1 GUI: 1510, Tier 2 Web/Self-Hosted: 797, Tier 3 Power Tools: 319 | 1510 Desktop GUI, 796 Self-Hosted, 1 Web Apps, 308 CLI/Power Tools, 11 Open References) | 78 Topic Cluster Guides across 6 Pillars | 9 Curated Bundles.
+Catalog Size: 2627 open-source tools (Tier 1 GUI: 1511, Tier 2 Web/Self-Hosted: 797, Tier 3 Power Tools: 319 | 1511 Desktop GUI, 796 Self-Hosted, 1 Web Apps, 308 CLI/Power Tools, 11 Open References) | 78 Topic Cluster Guides across 6 Pillars | 9 Curated Bundles.
 
 ## Primary Endpoints
 - [Homepage & Interactive Catalog](https://davanzokeoma.github.io/HubHum/): Search and filter free software by format, OS, and everyday task
@@ -11,7 +11,7 @@ Catalog Size: 2626 open-source tools (Tier 1 GUI: 1510, Tier 2 Web/Self-Hosted: 
 - [Full Plain-English Software Digest (RAG)](https://davanzokeoma.github.io/HubHum/llms-full.txt): Structured index of every app summarized by category
 - [OpenAPI 3.0 Spec](https://davanzokeoma.github.io/HubHum/api/openapi.yaml): OpenAPI definition for public HubHum endpoints ([Swagger JSON](https://davanzokeoma.github.io/HubHum/api/swagger.json))
 - [AI Plugin Manifest](https://davanzokeoma.github.io/HubHum/.well-known/ai-plugin.json): Standard agent discovery manifest
-- [Open JSON Catalog API](https://davanzokeoma.github.io/HubHum/api/catalog.json): Machine-readable metadata for all 2626 software cards
+- [Open JSON Catalog API](https://davanzokeoma.github.io/HubHum/api/catalog.json): Machine-readable metadata for all 2627 software cards
 - [Topic Clusters & Bundles JSON API](https://davanzokeoma.github.io/HubHum/api/clusters.json): Hierarchical topic guide tree and curated starter bundles
 - [RSS Feed](https://davanzokeoma.github.io/HubHum/feed.xml): Latest indexed software guides and category comparisons
 - [About & Editorial Transparency](https://davanzokeoma.github.io/HubHum/about/): Methodology, official link verification policy, and #ad isolation
@@ -28,11 +28,11 @@ Catalog Size: 2626 open-source tools (Tier 1 GUI: 1510, Tier 2 Web/Self-Hosted: 
   - [Free Password Managers & Auth Vaults (22 apps)](https://davanzokeoma.github.io/HubHum/guides/security-privacy/free-password-managers/)
   - [Privacy Tools, VPNs & Network Monitors (27 apps)](https://davanzokeoma.github.io/HubHum/guides/security-privacy/password-network-privacy/)
   - [Privacy Cleaners & System Auditors (10 apps)](https://davanzokeoma.github.io/HubHum/guides/security-privacy/system-cleaners-auditors/)
-- [Productivity (1317 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/)
-  - [Encrypted Notes, Wikis & Knowledge Apps (241 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/notes-knowledge-apps/)
-  - [Free PDF, Document & E-Book Tools (172 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/pdf-document-office-tools/)
-  - [Window Switchers & Everyday Workflow Helpers (600 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/desktop-workflow-helpers/)
-  - [Local AI Assistants, LLM Studios & Chat Workspaces (304 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/ai-local-assistants-chat/)
+- [Productivity (1318 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/)
+  - [Encrypted Notes, Wikis & Knowledge Apps (237 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/notes-knowledge-apps/)
+  - [Free PDF, Document & E-Book Tools (180 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/pdf-document-office-tools/)
+  - [Window Switchers & Everyday Workflow Helpers (601 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/desktop-workflow-helpers/)
+  - [Local AI Assistants, LLM Studios & Chat Workspaces (300 apps)](https://davanzokeoma.github.io/HubHum/guides/productivity/ai-local-assistants-chat/)
 - [Web Apps & Cloud (746 apps)](https://davanzokeoma.github.io/HubHum/guides/web-apps-cloud/)
   - [Self-Hosted CMS, Blogs & Publishing Platforms (329 apps)](https://davanzokeoma.github.io/HubHum/guides/web-apps-cloud/self-hosted-cms-blogs/)
   - [Personal Cloud Hubs, Photos & File Sharing (118 apps)](https://davanzokeoma.github.io/HubHum/guides/web-apps-cloud/self-hosted-cloud-apps/)

@@ -28390,6 +28390,34 @@
     "updated_at": "2026-11-23"
   },
   {
+    "slug": "orkas",
+    "name": "Orkas",
+    "tagline": "Your local AI team for desktop",
+    "repo_url": "https://github.com/orkas-ai/orkas",
+    "full_name": "orkas-ai/orkas",
+    "category": "Productivity",
+    "tags": [
+      "ai",
+      "desktop"
+    ],
+    "icon": "/icons/orkas.png",
+    "is_webapp": false,
+    "app_type": "desktop",
+    "operatingSystem": "Windows, macOS",
+    "license": "Open Source (MIT)",
+    "stars": 7684,
+    "tier": "tier1_gui",
+    "summary": "An open-source desktop app featuring an AI Commander that coordinates specialist agents to turn your goals into finished work.",
+    "i18n": {
+      "it": "Un'applicazione desktop open-source con un Commander IA che coordina agenti specialistici per completare i tuoi progetti.",
+      "es": "Una aplicación de escritorio de código abierto con un Commander de IA que coordina agentes especializados para terminar tus tareas.",
+      "fr": "Une application de bureau open-source dotée d'un Commander IA qui coordonne des agents spécialisés pour réaliser vos projets.",
+      "de": "Eine Open-Source-Desktop-App mit einem KI-Commander, der spezialisierte Agenten koordiniert, um Ihre Aufgaben zu erledigen."
+    },
+    "download_url": "https://github.com/Orkas-AI/Orkas/releases/download/v2026.11.26/Orkas.Setup.2.8.0.exe",
+    "updated_at": "2026-12-02"
+  },
+  {
     "slug": "watchyourlan",
     "name": "WatchYourLAN",
     "tagline": "Keep track of every device on your network.",
