@@ -12,7 +12,7 @@ parent_slug: "security-privacy"
 child_slugs: ["security-privacy/system-cleaners-auditors/best-system-cleaners-auditors", "security-privacy/system-cleaners-auditors/how-to-choose-system-cleaners-auditors", "security-privacy/system-cleaners-auditors/troubleshooting-system-cleaners-auditors"]
 sibling_slugs: []
 app_slugs: ["mole", "pentagi", "termix", "winhance", "sophia-script-for-windows", "cloud-torrent", "shadowrocket-rules", "sophiapp", "pangolin-desktop", "download-directory-github-io"]
-updated_at: "2026-12-04"
+updated_at: "2026-12-05"
 ---
 
 ## Plain-English Overview: Privacy Cleaners & System Auditors

@@ -12,7 +12,7 @@ parent_slug: "productivity/notes-knowledge-apps"
 child_slugs: []
 sibling_slugs: ["productivity/notes-knowledge-apps/best-notes-knowledge-apps", "productivity/notes-knowledge-apps/troubleshooting-notes-knowledge-apps"]
 app_slugs: ["awesome", "free-programming-books-zh-cn", "marktext", "drawio-desktop", "joplin", "imhex"]
-updated_at: "2026-12-04"
+updated_at: "2026-12-05"
 ---
 
 ## How to Choose Free Encrypted Notes, Wikis & Knowledge Apps Without Getting Lost
