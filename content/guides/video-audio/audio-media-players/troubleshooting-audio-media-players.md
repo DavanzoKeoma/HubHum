@@ -12,7 +12,7 @@ parent_slug: "video-audio/audio-media-players"
 child_slugs: []
 sibling_slugs: ["video-audio/audio-media-players/best-audio-media-players", "video-audio/audio-media-players/how-to-choose-audio-media-players"]
 app_slugs: ["spotube", "iina", "pear-desktop", "yesplaymusic", "navidrome"]
-updated_at: "2026-12-05"
+updated_at: "2026-12-06"
 ---
 
 ## Fixing Common Problems with Free Audio Editors & Music Players
