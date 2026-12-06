@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/vcards.png"
 stars: 6530
 source_url: "https://github.com/metowolf/vCards"
-download_url: "https://github.com/metowolf/vCards/releases/download/2026.11.29-042933/default.vcf"
-downloadUrl: "https://github.com/metowolf/vCards/releases/download/2026.11.29-042933/default.vcf"
+download_url: "https://github.com/metowolf/vCards/releases/download/2026.12.05-164742/default.vcf"
+downloadUrl: "https://github.com/metowolf/vCards/releases/download/2026.12.05-164742/default.vcf"
 download_label: "Download (default.vcf)"
 license: "Custom Open License"
 scouting_tier: "tier1_gui"
@@ -57,7 +57,7 @@ vCards lets you import local contact pictures and phone numbers into your phone.
 - Free to download and use.
 
 ### How to install (Download)
-- **Download the contact file:** [Download vCard file (default.vcf)](https://github.com/metowolf/vCards/releases/download/2026.11.29-042933/default.vcf)
+- **Download the contact file:** [Download vCard file (default.vcf)](https://github.com/metowolf/vCards/releases/download/2026.12.05-164742/default.vcf)
 
 ### Pros and Cons
 * **Pros:** free forever, no subscription, works on iPhone and Android, easy to add photos.  

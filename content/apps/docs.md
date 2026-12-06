@@ -10,8 +10,8 @@ category: "Web Apps & Cloud"
 icon: "/icons/docs.png"
 stars: 17004
 source_url: "https://github.com/suitenumerique/docs"
-download_url: "https://docs.la-suite.eu/"
-downloadUrl: "https://docs.la-suite.eu/"
+download_url: "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/"
+downloadUrl: "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/"
 download_label: "Official Setup & Docs →"
 license: "Open Source (MIT)"
 scouting_tier: "tier2_webapp"
@@ -57,7 +57,7 @@ Team leaders who need shared notes, teachers who want collaborative lesson plans
 - Granular access control for shared documents.
 
 ### How to install (Download)
-Use the online version: [Open Docs](https://docs.la-suite.eu/).  
+Use the online version: [Open Docs](https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/).  
 If you prefer to host it yourself, follow the installation guide: [Self‑hosting guide](https://github.com/suitenumerique/docs/blob/main/documentation/installation/README.md).
 
 ### Pros and Cons
