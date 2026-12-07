@@ -12,7 +12,7 @@ parent_slug: "video-audio/audio-media-players"
 child_slugs: []
 sibling_slugs: ["video-audio/audio-media-players/how-to-choose-audio-media-players", "video-audio/audio-media-players/troubleshooting-audio-media-players"]
 app_slugs: ["spotube", "iina", "pear-desktop", "yesplaymusic", "navidrome", "spotx", "vlc", "blackhole"]
-updated_at: "2026-12-06"
+updated_at: "2026-12-07"
 ---
 
 ## Quick Answer: Spotube vs iina
