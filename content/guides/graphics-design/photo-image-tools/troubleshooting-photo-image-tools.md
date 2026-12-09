@@ -12,7 +12,7 @@ parent_slug: "graphics-design/photo-image-tools"
 child_slugs: []
 sibling_slugs: ["graphics-design/photo-image-tools/best-photo-image-tools", "graphics-design/photo-image-tools/how-to-choose-photo-image-tools"]
 app_slugs: ["photoprism", "flameshot", "svgo", "imagetoolbox", "easydict"]
-updated_at: "2026-12-08"
+updated_at: "2026-12-09"
 ---
 
 ## Fixing Common Problems with Free Photo Optimizers, Galleries & Screen Capture
