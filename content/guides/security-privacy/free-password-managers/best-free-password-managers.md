@@ -12,7 +12,7 @@ parent_slug: "security-privacy/free-password-managers"
 child_slugs: []
 sibling_slugs: ["security-privacy/free-password-managers/how-to-choose-free-password-managers", "security-privacy/free-password-managers/troubleshooting-free-password-managers"]
 app_slugs: ["gitleaks", "ente", "keepassxc", "metube", "hackbrowserdata", "clients", "pocket-id", "git-credential-manager"]
-updated_at: "2026-12-11"
+updated_at: "2026-12-12"
 ---
 
 ## Quick Answer: Gitleaks vs ente
