@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/react-native-web.png"
 stars: 22162
 source_url: "https://github.com/necolas/react-native-web"
-download_url: "https://necolas.github.io/react-native-web"
-downloadUrl: "https://necolas.github.io/react-native-web"
+download_url: "https://react.github.io/react-native-web"
+downloadUrl: "https://react.github.io/react-native-web"
 download_label: "Visit Official Site"
 license: "Open Source (MIT)"
 scouting_tier: "tier1_gui"
@@ -55,7 +55,7 @@ React Native for Web helps developers build websites using the same logic and de
 *   **Consistent Experience:** Ensures that buttons, layouts, and interactions behave the same way on every device.
 
 ### How to install (Download)
-This project is a code library intended for developers. You can view the documentation and integration guides at the [Official Website](https://necolas.github.io/react-native-web).
+This project is a code library intended for developers. You can view the documentation and integration guides at the [Official Website](https://react.github.io/react-native-web).
 
 ### Pros and Cons
 *   **Pros:** Completely free to use, reduces duplicate work, and creates a consistent look across mobile and web.
