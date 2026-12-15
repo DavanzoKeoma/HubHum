@@ -2,18 +2,18 @@
   "schema_version": "1.1",
   "project": "HubHum — A Git Hub for Humans",
   "site_url": "https://davanzokeoma.github.io/HubHum/",
-  "generated_at": "2026-12-02T07:19:34.731796+00:00",
-  "total_apps": 2627,
+  "generated_at": "2026-12-15T01:45:18.840904+00:00",
+  "total_apps": 2628,
   "tier_counts": {
     "tier3_powertool": 319,
     "tier2_webapp": 797,
-    "tier1_gui": 1511
+    "tier1_gui": 1512
   },
   "app_type_counts": {
     "resource": 11,
     "cli": 308,
     "selfhosted": 796,
-    "desktop": 1511,
+    "desktop": 1512,
     "webapp": 1
   },
   "categories": {
@@ -23,7 +23,7 @@
     "Utilities & Power Tools": 306,
     "Video & Audio": 122,
     "Web Apps & Cloud": 746,
-    "Websites & SEO": 6
+    "Websites & SEO": 7
   },
   "apps": [
     {
@@ -8954,7 +8954,7 @@
         "fr": "Cet outil permet d'utiliser le code d'applications mobiles pour créer des sites web réactifs qui fonctionnent comme des applications natives.",
         "de": "Dieses Werkzeug ermöglicht die Nutzung von Mobile-App-Code für die Erstellung reaktionsschneller Websites, die sich wie native Apps anfühlen."
       },
-      "download_url": "https://necolas.github.io/react-native-web",
+      "download_url": "https://react.github.io/react-native-web",
       "updated_at": "2026-11-21"
     },
     {
@@ -11586,7 +11586,7 @@
         "fr": "Docs permet aux équipes d'écrire, organiser et partager des documents en temps réel, tout en gardant les données sous votre contrôle.",
         "de": "Docs ermöglicht Teams, Dokumente in Echtzeit zu schreiben, zu organisieren und zu teilen, während die Daten unter Ihrer Kontrolle bleiben."
       },
-      "download_url": "https://docs.la-suite.eu/",
+      "download_url": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
       "updated_at": "2026-11-21"
     },
     {
@@ -33061,7 +33061,7 @@
         "fr": "vCards ajoute des photos et des numéros locaux à vos contacts, améliorant l’affichage des appels et messages sur iOS et Android.",
         "de": "vCards fügt Ihren Kontakten lokale Fotos und Nummern hinzu und verbessert die Anzeige von Anrufen und Nachrichten auf iOS und Android."
       },
-      "download_url": "https://github.com/metowolf/vCards/releases/download/2026.11.29-042933/default.vcf",
+      "download_url": "https://github.com/metowolf/vCards/releases/download/2026.12.05-164742/default.vcf",
       "updated_at": "2026-11-23"
     },
     {
@@ -73492,6 +73492,34 @@
       },
       "download_url": "https://vectors.nlpl.eu/explore/embeddings/",
       "updated_at": "2026-11-25"
+    },
+    {
+      "slug": "akii-seo-ai-search-optimizer",
+      "name": "Akii SEO & AI Search Optimizer",
+      "tagline": "Boost search rankings across AI engines.",
+      "repo_url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "full_name": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "category": "Websites & SEO",
+      "tags": [
+        "seo",
+        "ai"
+      ],
+      "icon": "/icons/akii-seo-ai-search-optimizer.png",
+      "is_webapp": false,
+      "app_type": "desktop",
+      "operatingSystem": "Windows, macOS, Linux",
+      "license": "Open Source (MIT)",
+      "stars": 85,
+      "tier": "tier1_gui",
+      "summary": "Optimize your website for traditional search engines and AI assistants directly from your coding environment.",
+      "i18n": {
+        "it": "Ottimizza il tuo sito per i motori di ricerca tradizionali e gli assistenti IA direttamente dal tuo ambiente di sviluppo.",
+        "es": "Optimiza tu sitio web para buscadores tradicionales y asistentes de inteligencia artificial directamente desde tu terminal.",
+        "fr": "Optimisez votre site web pour les moteurs de recherche et les assistants intelligents directement depuis votre espace de travail.",
+        "de": "Optimieren Sie Ihre Website für klassische Suchmaschinen und KI-Assistenten direkt in Ihrer Entwicklungsumgebung."
+      },
+      "download_url": "https://akii.com/portfolio#search-optimizer",
+      "updated_at": "2026-12-15"
     },
     {
       "slug": "iliad-unofficial-api",
