@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/skiasharp.png"
 stars: 5640
 source_url: "https://github.com/mono/SkiaSharp"
-download_url: "https://mono.github.io/SkiaSharp/"
-downloadUrl: "https://mono.github.io/SkiaSharp/"
+download_url: "https://dotnet.github.io/SkiaSharp/"
+downloadUrl: "https://dotnet.github.io/SkiaSharp/"
 download_label: "Visit Official Site"
 license: "Open Source (MIT)"
 scouting_tier: "tier1_gui"
@@ -55,7 +55,7 @@ SkiaSharp is a tool that helps software creators draw shapes, text, and images i
 * **Consistent Look:** Ensures that your visual elements appear the same regardless of the device being used.
 
 ### How to install (Download)
-SkiaSharp is distributed as a package for software projects. You can find the official packages and setup instructions on the [SkiaSharp NuGet page](https://www.nuget.org/packages/SkiaSharp). For detailed guidance on how to integrate it into your project, visit the [official documentation site](https://mono.github.io/SkiaSharp/).
+SkiaSharp is distributed as a package for software projects. You can find the official packages and setup instructions on the [SkiaSharp NuGet page](https://www.nuget.org/packages/SkiaSharp). For detailed guidance on how to integrate it into your project, visit the [official documentation site](https://dotnet.github.io/SkiaSharp/).
 
 ### Pros and Cons
 * **Pros:** Completely free and open-source, highly efficient, and supports a massive variety of platforms.

@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/shattered-pixel-dungeon.png"
 stars: 6864
 source_url: "https://github.com/00-Evan/shattered-pixel-dungeon"
-download_url: "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.2/ShatteredPD-v4.0.2-Android.apk"
-downloadUrl: "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.2/ShatteredPD-v4.0.2-Android.apk"
+download_url: "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Android.apk"
+downloadUrl: "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Android.apk"
 download_label: "Download for Android (.apk)"
 license: "Open Source (GPL v3)"
 scouting_tier: "tier1_gui"
@@ -58,7 +58,7 @@ Shattered Pixel Dungeon is a captivating strategy game where you explore ever-ch
 
 ### How to install (Download)
 You can download the latest official release directly for Android devices:
-* [Download for Android (.apk)](https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.2/ShatteredPD-v4.0.2-Android.apk)
+* [Download for Android (.apk)](https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Android.apk)
 * [Download alternative Android version (.apk)](https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.2/ShatteredPD-v4.0.2-GPlay.apk)
 
 You can also find official store links and desktop versions on the [Shattered Pixel Dungeon Official Website](https://shatteredpixel.com/shatteredpd/).
