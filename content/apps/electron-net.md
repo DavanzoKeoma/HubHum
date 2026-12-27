@@ -10,8 +10,8 @@ category: "Productivity"
 icon: "/icons/electron-net.png"
 stars: 7598
 source_url: "https://github.com/ElectronNET/Electron.NET"
-download_url: "https://gitter.im/ElectronNET/community"
-downloadUrl: "https://gitter.im/ElectronNET/community"
+download_url: "https://electronnet.github.io/"
+downloadUrl: "https://electronnet.github.io/"
 download_label: "Visit Official Site"
 license: "Open Source (MIT)"
 scouting_tier: "tier1_gui"
@@ -55,7 +55,7 @@ Electron.NET lets you turn your existing web-based projects into standalone desk
 * **Flexible Architecture:** Choose between a full web-server approach or a lightweight console-based setup depending on your project needs.
 
 ### How to install (Download)
-To get started, you will need to have .NET 8/10 and [Node.js (version 22.x or later)](https://nodejs.org) installed on your computer. You can then add the necessary components to your project via the NuGet package manager in your development environment. For community support and guidance, visit the [Electron.NET Gitter community page](https://gitter.im/ElectronNET/community).
+To get started, you will need to have .NET 8/10 and [Node.js (version 22.x or later)](https://nodejs.org) installed on your computer. You can then add the necessary components to your project via the NuGet package manager in your development environment. For community support and guidance, visit the [Electron.NET Gitter community page](https://electronnet.github.io/).
 
 ### Pros and Cons
 * **Pros:** Free and open-source, allows reuse of existing web skills, and supports modern .NET features.
